@@ -1,4 +1,19 @@
 <Solution>
+  <Folder Name="/deploy/" />
+  <Folder Name="/docker/" />
+  <Folder Name="/docker/postgres/">
+    <File Path="init.sql" />
+  </Folder>
+  <Folder Name="/docs/" />
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path=".env" />
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="docker-compose.yml" />
+    <File Path="README.md" />
+  </Folder>
   <Folder Name="/src/">
     <Project Path="src/ShopFlow.Application/ShopFlow.Application.csproj" />
     <Project Path="src/ShopFlow.Domain/ShopFlow.Domain.csproj" />
